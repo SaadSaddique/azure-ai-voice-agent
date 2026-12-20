@@ -1,0 +1,9 @@
+# Voice Agent: Voice Live (Azure AI) for hearing and speaking, Twilio for phone calls.
+fastapi==0.142.2
+uvicorn[standard]==0.54.0
+httpx>=0.28          # the Menu Agent's /chat API, Twilio REST
+python-dotenv>=1.0   # reads .env
+numpy>=2.0           # audio buffers and resampling
+websockets>=14       # Voice Live connection
+certifi>=2024        # CA bundle for the TLS handshake
+sounddevice>=0.5     # optional: microphone and speaker for the terminal call
