@@ -1,4 +1,4 @@
-# Voice Agent
+# AI-Powered Voice Ordering & Booking Agent
 
 Real-time voice for the [Menu Agent](../Menu_Agent/README.md). Customers can place a catering order by talking,
 on a phone call or from the web chat, instead of typing. The Voice Agent listens and speaks; the Menu Agent
